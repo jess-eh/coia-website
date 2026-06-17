@@ -1,0 +1,5 @@
+# Internal documents — not part of the website
+*.pdf
+orig_backup/
+*.zip
+_check.html
