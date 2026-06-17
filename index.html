@@ -87,20 +87,14 @@
   .hero p.sub{color:#3C4D63;font-size:clamp(18px,2.1vw,21px);max-width:50ch;margin:24px 0 36px;}
   .hero-cta{display:flex;gap:16px;flex-wrap:wrap;}
 
-  /* Hero image placeholder */
+  /* Hero image */
   .hero-img{
-    position:relative;border-radius:24px;overflow:hidden;min-height:420px;
-    background:
-      radial-gradient(circle at 30% 25%, rgba(255,255,255,.5), transparent 40%),
-      linear-gradient(135deg,var(--sky) 0%, var(--teal) 100%);
+    position:relative;border-radius:24px;overflow:hidden;min-height:540px;
+    background:linear-gradient(135deg,var(--sky) 0%, var(--teal) 100%);
     box-shadow:0 26px 60px rgba(20,58,102,.28);
-    display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;
   }
-  .hero-img .ph{padding:28px;}
-  .hero-img .ph svg{width:64px;height:64px;opacity:.9;margin-bottom:14px;}
-  .hero-img .ph span{display:block;font-weight:600;font-size:15px;letter-spacing:.04em;opacity:.92;}
-  .hero-img .ph small{display:block;font-size:13px;opacity:.7;margin-top:6px;}
-  .hero-img::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px);background-size:38px 38px;mix-blend-mode:overlay;}
+  .hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,58,102,.10) 0%,transparent 30%,transparent 70%,rgba(20,58,102,.16) 100%);pointer-events:none;}
   .float-chip{position:absolute;background:#fff;color:var(--navy);font-weight:700;font-size:14px;padding:10px 16px;border-radius:14px;box-shadow:0 12px 28px rgba(20,58,102,.22);display:flex;align-items:center;gap:8px;z-index:2;}
   .float-chip .dot{width:9px;height:9px;border-radius:50%;}
   .chip-a{top:24px;left:-14px;}
@@ -258,14 +252,11 @@
         <a href="#manifesto" class="btn btn-outline">Read our manifesto</a>
       </div>
     </div>
-    <div class="hero-img" role="img" aria-label="Hero image placeholder — a welcoming illustration of people connecting online">
+    <div class="hero-img">
+      <!-- Save your photo into this folder named exactly: hero.jpg -->
+      <img src="hero.jpg" alt="A Canadian Pride flag — a red maple leaf on white with rainbow stripes — at an outdoor community gathering" loading="eager" style="object-position:center;" />
       <div class="float-chip chip-a"><span class="dot" style="background:var(--teal)"></span>People before algorithms</div>
       <div class="float-chip chip-b"><span class="dot" style="background:var(--coral)"></span>Made in Canada 🇨🇦</div>
-      <div class="ph">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="9" r="1.8"/><path d="m21 16-5-5L5 21"/></svg>
-        <span>Hero image goes here</span>
-        <small>Replace with your photo or illustration (≈ 1000 × 800px)</small>
-      </div>
     </div>
   </div>
 </header>
